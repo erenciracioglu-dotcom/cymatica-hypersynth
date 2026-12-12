@@ -228,6 +228,8 @@ input[type=range]::-moz-range-thumb{width:14px;height:14px;border-radius:50%;bac
 @media (max-width:480px){.cineFab{width:48px;height:48px;padding:0;justify-content:center;gap:0;font-size:0}.cineFab svg{width:21px;height:21px}}
 .cineFab[hidden],body.cine .cineFab,body.noui .cineFab,body.splash .cineFab{display:none}
 #top .tb.cineBtn{font-size:12.5px;gap:6px;padding:0 12px}
+/* phones: the instrument panel opened over the Cosmos/FX/Song drawer and swallowed its taps; an open drawer now hides it */
+@media (max-width:720px){#drawer:not(.off)~#insp{opacity:0;pointer-events:none}}
 @media (max-width:760px){#top .tb.cineBtn{font-size:0;gap:0;padding:0 10px}}
 .cineBtn{background:linear-gradient(180deg,#ff4d5e,#d72642)!important;color:#fff!important;border-color:transparent!important;box-shadow:0 0 0 1px rgba(255,120,135,.45),0 4px 18px rgba(255,60,85,.45);font-weight:700}
 .cineBtn:hover,.cineBtn:focus-visible{background:linear-gradient(180deg,#ff6473,#e5304c)!important;box-shadow:0 0 0 1px rgba(255,150,160,.6),0 4px 24px rgba(255,60,85,.65)}
@@ -8718,7 +8720,7 @@ CY.UI = (() => {
       for (const cm of D.CAMS) {
         camPills.append(h('button', { class: 'pill' + (S.camMode === cm.id ? ' on' : ''), title: cm.desc, onclick: () => A.setCamMode(cm.id) }, cm.name));
       }
-      A.HSW.forEach((w, i) => camPills.append(h('button', { class: 'pill', title: 'Opens 3D Cinema in this HyperSynth world: play pads, keys and the screen over your song', onclick: () => { UI().closeAll(); A.hsWorld(i); } }, w.name)));
+      A.HSW.forEach((w, i) => camPills.append(h('button', { class: 'pill', title: 'Opens 3D Cinema in this HyperSynth world: play pads, keys and the screen over your song', onclick: () => { closeAll(); A.hsWorld(i); } }, w.name)));
       box.append(h('div', { class: 'sec' }, h('h4', null, '3D Cinema Camera'), camPills,
         h('div', { style: { marginTop: '8px' } }, h('button', { class: 'act primary', style: { width: '100%' }, html: U.icon('cine') + '<span>' + (A.R.cine ? 'Exit 3D Cinema' : 'Launch 3D Cinema (C)') + '</span>', onclick: () => A.cinema(!A.R.cine) }))));
       // 4. Living Acoustic Systems
