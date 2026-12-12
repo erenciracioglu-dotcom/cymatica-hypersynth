@@ -19,6 +19,7 @@ A mashup of two browser instruments, [CYMATICA](https://github.com/erenciraciogl
 - **Loop recording** lays down two-bar layers on your song's sixteenth-note grid.
 - **One sound, one recording.** HyperSynth plays through CYMATICA's audio engine. The video recorder (`V`) captures whichever world is on screen, with both instruments.
 - While a HyperSynth world is up, CYMATICA stops drawing its own 3D view, so the graphics card draws only one world.
+- **On phones** the instrument panel folds to a bar above the dock (tap its title to open it), two fingers pinch to zoom and pan, and Cosmos → Sand density → **Off** turns the sand grains off for slow phones.
 
 ![CYMATICA with the Cinema button](docs/editor.jpg)
 
@@ -34,6 +35,7 @@ One HTML file, no server, works offline. Download `index.html` and open it in Ch
 - Ekrana tıklayıp sürükleyerek, pedler ve tuşlarla çalarsın. Notalar şarkının kök notasını, gamını ve temposunu izler; makamlarda 53 koma mikrotonları da dahil.
 - `1`–`4` CYMATICA'nın kameraları, `5`–`8` HyperSynth'in dünyaları. `Esc` sinemadan çıkar.
 - Arka planda senin şarkın çalar; `Boşluk` durdurup başlatır. HyperSynth'in kendi eşliklerinden birini seçince şarkı durur, geri dönünce aynı vuruştan devam eder.
+- Telefonda enstrüman paneli alttaki şeridin üstünde katlanır (başlığına dokununca açılır), iki parmakla yakınlaştırıp kaydırabilirsin; Cosmos → Sand density → **Off** kum parçacıklarını tamamen kapatır.
 - Döngü kaydı şarkının ızgarasına oturur. Video kaydı (`V`) ekrandaki dünyayı ve iki enstrümanın sesini birlikte kaydeder.
 
 Tek HTML dosyası; sunucu ya da internet gerekmez.
